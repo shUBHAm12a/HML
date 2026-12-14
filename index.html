@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Home | HML Towing &amp; Recovery</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,800;1,800&family=Oswald:wght@600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <div class="in">
+        <a class="logo" href="index.html">H<b>M</b>L</a>
+        <button class="btn" id="menu" aria-expanded="false">Menu</button>
+        <nav>
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="about.html">About</a>
+          <div class="drop">
+            <a href="services.html">Services ▾</a>
+            <ul>
+              <li><a href="breakdown.html">Breakdown</a></li>
+              <li><a href="accident.html">Accident</a></li>
+              <li><a href="low-cars.html">Low cars</a></li>
+              <li><a href="heavy.html">Heavy and medium</a></li>
+              <li><a href="transport.html">Transport</a></li>
+            </ul>
+          </div>
+          <a href="blog.html">Blog</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    
+    <main>
+      <h1 class="sr">HML Towing and Recovery: heavy, medium and low cars</h1>
+      <img
+        class="banner"
+        src="images/banner.jpg"
+        alt="HML Towing and Recovery truck carrying a black car"
+      >
+
+      <div class="qband">
+        <div class="in two">
+          <div>
+            <h2>Need a tow? Ask for a price.</h2>
+            <p>
+              Tell us where the vehicle is, where it’s going and what’s wrong with it.
+              Your details become a text message for you to send us.
+            </p>
+          </div>
+
+          <form id="f" class="quote">
+            <h2>Get a free quote</h2>
+            <input name="n" type="text" placeholder="Name" aria-label="Name" required>
+            <input name="em" type="email" placeholder="Email" aria-label="Email">
+            <input name="ph" type="tel" placeholder="Phone" aria-label="Phone" required>
+            <input name="from" type="text" placeholder="Pickup location" aria-label="Pickup location" required>
+            <input name="to" type="text" placeholder="Drop-off location" aria-label="Drop-off location">
+            <select name="t" aria-label="Service">
+              <option>Breakdown towing</option>
+              <option>Accident recovery</option>
+              <option>Low car towing</option>
+              <option>Heavy or medium towing</option>
+              <option>Vehicle transport</option>
+            </select>
+            <textarea name="d" rows="3" placeholder="Message" aria-label="Message"></textarea>
+            <button class="btn">Submit</button>
+            <div id="out" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+
+      <section>
+        <div class="in">
+          <h2>What we can do for you</h2>
+          <div class="list">
+            <div>
+              <h3><a href="breakdown.html">Breakdown towing</a></h3>
+              <p>
+                Flat battery, overheating or a gearbox that has given up.
+                We load your vehicle and take it home or to your mechanic.
+              </p>
+            </div>
+            <div>
+              <h3><a href="accident.html">Accident recovery</a></h3>
+              <p>
+                We collect damaged vehicles and deliver them to a panel beater or another place you choose.
+                Get clear of traffic first, and ring 111 if anyone is hurt.
+              </p>
+            </div>
+            <div>
+              <h3><a href="low-cars.html">Low car towing</a></h3>
+              <p>
+                Lowered, sports and show cars need careful loading,
+                so tell us about clearance before we leave.
+              </p>
+            </div>
+            <div>
+              <h3><a href="heavy.html">Heavy and medium towing</a></h3>
+              <p>
+                Vans, light trucks and larger vehicles.
+                The more we know, the better we can match the truck to the job.
+              </p>
+            </div>
+            <div>
+              <h3><a href="transport.html">Vehicle transport</a></h3>
+              <p>
+                For cars you have bought, projects that don’t run and trips to a show.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="alt">
+        <div class="in">
+          <h2>How a tow works</h2>
+          <ol class="steps">
+            <li><b>Get in touch.</b> Share your location, vehicle and destination.</li>
+            <li><b>Agree on the price.</b> Ask anything before the truck leaves.</li>
+            <li><b>We load it.</b> Have your keys ready and take out valuables.</li>
+            <li><b>We deliver it.</b> Check the vehicle over at drop-off.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section>
+        <div class="in two">
+          <div>
+            <h2>While you wait</h2>
+            <p>
+              Stay well clear of traffic, turn on your hazard lights and keep your phone charged.
+              In an emergency, ring 111.
+            </p>
+          </div>
+          <div>
+            <h2>Heavy, medium or low</h2>
+            <p>
+              Vans and light trucks, everyday cars, and lowered or sports cars.
+              Tell us the make and model so the right gear turns up.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="in">
+        <p class="logo">H<b>M</b>L</p>
+        <p>Towing &amp; Recovery, Auckland, New Zealand</p>
+        <p class="copy">© 2026 HML Towing &amp; Recovery | All Rights Reserved</p>
+      </div>
+    </footer>
+
+    <div class="bar">
+      <a class="btn call" href="contact.html">Call now</a>
+      <a class="btn o" href="contact.html">Text details</a>
+    </div>
+
+    <script src="site.js"></script>
+  </body>
+</html>
