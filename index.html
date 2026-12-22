@@ -10,11 +10,13 @@
     >
     <link rel="stylesheet" href="style.css">
   </head>
-  <body>
+  <body class="home-page">
     <header>
       <div class="in">
-        <a class="logo" href="index.html">H<b>M</b>L</a>
-        <button class="btn" id="menu" aria-expanded="false">Menu</button>
+        <a class="logo home-logo" href="index.html">H<b>M</b>L<span>Towing &amp; Recovery</span></a>
+        <button class="btn" id="menu" aria-label="Open navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
         <nav>
           <a href="index.html" aria-current="page">Home</a>
           <a href="about.html">About</a>
@@ -35,20 +37,11 @@
         </nav>
       </div>
     </header>
-
-    
     <main>
-      <h1 class="sr">HML Towing and Recovery: heavy, medium and low cars</h1>
-      <img
-        class="banner"
-        src="images/banner.jpg"
-        alt="HML Towing and Recovery truck carrying a black car"
-      >
-
-      <div class="qband">
-        <div class="in two">
-          <div>
-            <h2>Need a tow? Ask for a price.</h2>
+      <section class="home-quote-hero">
+        <div class="in">
+          <div class="home-hero-content">
+            <h1>Need a tow? Ask for a price.</h1>
             <p>
               Tell us where the vehicle is, where it’s going and what’s wrong with it.
               Your details become a text message for you to send us.
@@ -74,7 +67,7 @@
             <div id="out" aria-live="polite"></div>
           </form>
         </div>
-      </div>
+      </section>
 
       <section>
         <div class="in">
@@ -151,9 +144,26 @@
     </main>
 
     <footer>
-      <div class="in">
+      <div class="in footer-content">
         <p class="logo">H<b>M</b>L</p>
-        <p>Towing &amp; Recovery, Auckland, New Zealand</p>
+        <p class="footer-description">Towing &amp; Recovery<br>Auckland, New Zealand</p>
+        <div class="footer-socials" role="img" aria-label="Facebook, Instagram, TikTok and WhatsApp">
+          <span class="social-icon facebook-icon" aria-hidden="true">f</span>
+          <svg class="social-icon instagram-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle class="instagram-dot" cx="17.5" cy="6.8" r="1"></circle>
+          </svg>
+          <svg class="social-icon tiktok-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M14 3h3c.3 2.4 1.7 4 4 4.5v3a8 8 0 0 1-4-2.1v6.8a5.5 5.5 0 1 1-5.5-5.5c.5 0 1 .1 1.5.2v3.2a2.5 2.5 0 1 0 1 2V3Z"></path>
+          </svg>
+          <svg class="social-icon whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L4 20l.8-3.8a8.5 8.5 0 1 1 15.7-4.4Z"></path>
+            <path d="M9 8.5c.2-.5.5-.5.8-.5h.4c.2 0 .4 0 .5.4l.7 1.7c.1.3.1.5-.1.7l-.5.6c-.2.2-.2.4 0 .6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.6.8c.3.1.4.3.4.5 0 .3-.2 1.2-.7 1.6-.5.4-1.2.6-2 .4-1-.2-2.2-.8-3.4-1.8-1-.9-1.8-2.1-2-3.2-.2-1 .1-1.9.4-2.4Z"></path>
+          </svg>
+        </div>
+        <p class="maps-mark">Google Maps</p>
+        <a class="btn footer-cta" href="contact.html">Get a free quote</a>
         <p class="copy">© 2026 HML Towing &amp; Recovery | All Rights Reserved</p>
       </div>
     </footer>

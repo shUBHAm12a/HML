@@ -8,7 +8,8 @@ if (PHONE) {
 
 document.getElementById("menu").onclick = (event) => {
   const isOpen = document.querySelector("nav").classList.toggle("open");
-  event.target.setAttribute("aria-expanded", isOpen);
+  event.currentTarget.setAttribute("aria-expanded", isOpen);
+  event.currentTarget.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
 };
 
 const f = document.getElementById("f");
