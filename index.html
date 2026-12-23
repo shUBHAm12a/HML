@@ -1,20 +1,67 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Home | HML Towing &amp; Recovery</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>24/7 Towing &amp; Roadside Assistance Auckland | HML</title>
+    <link rel="icon" type="image/svg+xml" href="images/hml-favicon.svg">
+    <link rel="apple-touch-icon" href="images/hml-favicon.svg">
+    <meta
+      name="description"
+      content="HML provides reliable 24/7 towing, accident recovery, breakdown towing and roadside assistance across Auckland, New Zealand."
+    />
+    <meta
+      name="keywords"
+      content="Auckland towing, 24/7 towing, breakdown towing, roadside assistance, vehicle recovery, accident towing"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta
+      property="og:title"
+      content="24/7 Towing &amp; Roadside Assistance | HML"
+    />
+    <meta
+      property="og:description"
+      content="Fast, secure and professional towing across Auckland, available 24/7."
+    />
+    <meta property="og:type" content="website" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AutomotiveBusiness",
+        "name": "HML Towing & Recovery",
+        "description": "24/7 towing and roadside assistance across Auckland, New Zealand.",
+        "areaServed": "Auckland",
+        "openingHours": "Mo-Su 00:00-23:59",
+        "serviceType": [
+          "Towing",
+          "Breakdown towing",
+          "Accident recovery",
+          "Vehicle transport",
+          "Roadside assistance"
+        ]
+      }
+    </script>
     <link
       href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,800;1,800&family=Oswald:wght@600&display=swap"
       rel="stylesheet"
-    >
-    <link rel="stylesheet" href="style.css">
+    />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body class="home-page">
     <header>
       <div class="in">
-        <a class="logo home-logo" href="index.html">H<b>M</b>L<span>Towing &amp; Recovery</span></a>
-        <button class="btn" id="menu" aria-label="Open navigation" aria-expanded="false">
+        <a class="logo home-logo" href="index.html" aria-label="HML Towing and Recovery">
+          <img src="images/hml-logo.svg" alt="HML Towing and Recovery" width="260" height="87">
+        </a>
+        <button
+          class="btn"
+          id="menu"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
           <span></span><span></span><span></span>
         </button>
         <nav>
@@ -41,20 +88,62 @@
       <section class="home-quote-hero">
         <div class="in">
           <div class="home-hero-content">
-            <h1>Need a tow? Ask for a price.</h1>
+            <h1>
+              <span>HML Towing &amp; Recovery</span
+              ><span
+                >Services: Available <b class="availability-247">24/7</b></span
+              >
+            </h1>
             <p>
-              Tell us where the vehicle is, where it’s going and what’s wrong with it.
-              Your details become a text message for you to send us.
+              Fast,
+              <span class="secure-copy">
+                <svg class="secure-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 2.5 20 6v5.4c0 5.1-3.3 8.7-8 10.1-4.7-1.4-8-5-8-10.1V6l8-3.5Z"
+                  ></path>
+                  <path d="m8.5 12 2.2 2.2 4.8-4.8"></path>
+                </svg>
+                Secure </span
+              >, and Professional Towing in Auckland<br />
+              Reliable Roadside Assistance, Anytime You Need.
             </p>
           </div>
 
           <form id="f" class="quote">
             <h2>Get a free quote</h2>
-            <input name="n" type="text" placeholder="Name" aria-label="Name" required>
-            <input name="em" type="email" placeholder="Email" aria-label="Email">
-            <input name="ph" type="tel" placeholder="Phone" aria-label="Phone" required>
-            <input name="from" type="text" placeholder="Pickup location" aria-label="Pickup location" required>
-            <input name="to" type="text" placeholder="Drop-off location" aria-label="Drop-off location">
+            <input
+              name="n"
+              type="text"
+              placeholder="Name"
+              aria-label="Name"
+              required
+            />
+            <input
+              name="em"
+              type="email"
+              placeholder="Email"
+              aria-label="Email"
+            />
+            <input
+              name="ph"
+              type="tel"
+              placeholder="Phone"
+              aria-label="Phone"
+              required
+            />
+            <input
+              name="from"
+              type="text"
+              placeholder="Pickup location"
+              aria-label="Pickup location"
+              required
+            />
+            <input
+              name="to"
+              type="text"
+              placeholder="Drop-off location"
+              aria-label="Drop-off location"
+            />
             <select name="t" aria-label="Service">
               <option>Breakdown towing</option>
               <option>Accident recovery</option>
@@ -62,7 +151,12 @@
               <option>Heavy or medium towing</option>
               <option>Vehicle transport</option>
             </select>
-            <textarea name="d" rows="3" placeholder="Message" aria-label="Message"></textarea>
+            <textarea
+              name="d"
+              rows="3"
+              placeholder="Message"
+              aria-label="Message"
+            ></textarea>
             <button class="btn">Submit</button>
             <div id="out" aria-live="polite"></div>
           </form>
@@ -76,35 +170,37 @@
             <div>
               <h3><a href="breakdown.html">Breakdown towing</a></h3>
               <p>
-                Flat battery, overheating or a gearbox that has given up.
-                We load your vehicle and take it home or to your mechanic.
+                Flat battery, overheating or a gearbox that has given up. We
+                load your vehicle and take it home or to your mechanic.
               </p>
             </div>
             <div>
               <h3><a href="accident.html">Accident recovery</a></h3>
               <p>
-                We collect damaged vehicles and deliver them to a panel beater or another place you choose.
-                Get clear of traffic first, and ring 111 if anyone is hurt.
+                We collect damaged vehicles and deliver them to a panel beater
+                or another place you choose. Get clear of traffic first, and
+                ring 111 if anyone is hurt.
               </p>
             </div>
             <div>
               <h3><a href="low-cars.html">Low car towing</a></h3>
               <p>
-                Lowered, sports and show cars need careful loading,
-                so tell us about clearance before we leave.
+                Lowered, sports and show cars need careful loading, so tell us
+                about clearance before we leave.
               </p>
             </div>
             <div>
               <h3><a href="heavy.html">Heavy and medium towing</a></h3>
               <p>
-                Vans, light trucks and larger vehicles.
-                The more we know, the better we can match the truck to the job.
+                Vans, light trucks and larger vehicles. The more we know, the
+                better we can match the truck to the job.
               </p>
             </div>
             <div>
               <h3><a href="transport.html">Vehicle transport</a></h3>
               <p>
-                For cars you have bought, projects that don’t run and trips to a show.
+                For cars you have bought, projects that don’t run and trips to a
+                show.
               </p>
             </div>
           </div>
@@ -115,9 +211,15 @@
         <div class="in">
           <h2>How a tow works</h2>
           <ol class="steps">
-            <li><b>Get in touch.</b> Share your location, vehicle and destination.</li>
-            <li><b>Agree on the price.</b> Ask anything before the truck leaves.</li>
-            <li><b>We load it.</b> Have your keys ready and take out valuables.</li>
+            <li>
+              <b>Get in touch.</b> Share your location, vehicle and destination.
+            </li>
+            <li>
+              <b>Agree on the price.</b> Ask anything before the truck leaves.
+            </li>
+            <li>
+              <b>We load it.</b> Have your keys ready and take out valuables.
+            </li>
             <li><b>We deliver it.</b> Check the vehicle over at drop-off.</li>
           </ol>
         </div>
@@ -128,8 +230,8 @@
           <div>
             <h2>While you wait</h2>
             <p>
-              Stay well clear of traffic, turn on your hazard lights and keep your phone charged.
-              In an emergency, ring 111.
+              Stay well clear of traffic, turn on your hazard lights and keep
+              your phone charged. In an emergency, ring 111.
             </p>
           </div>
           <div>
@@ -146,25 +248,51 @@
     <footer>
       <div class="in footer-content">
         <p class="logo">H<b>M</b>L</p>
-        <p class="footer-description">Towing &amp; Recovery<br>Auckland, New Zealand</p>
-        <div class="footer-socials" role="img" aria-label="Facebook, Instagram, TikTok and WhatsApp">
+        <p class="footer-description">
+          Towing &amp; Recovery<br />Auckland, New Zealand
+        </p>
+        <div
+          class="footer-socials"
+          role="img"
+          aria-label="Facebook, Instagram, TikTok and WhatsApp"
+        >
           <span class="social-icon facebook-icon" aria-hidden="true">f</span>
-          <svg class="social-icon instagram-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <svg
+            class="social-icon instagram-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
             <rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect>
             <circle cx="12" cy="12" r="4"></circle>
             <circle class="instagram-dot" cx="17.5" cy="6.8" r="1"></circle>
           </svg>
-          <svg class="social-icon tiktok-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M14 3h3c.3 2.4 1.7 4 4 4.5v3a8 8 0 0 1-4-2.1v6.8a5.5 5.5 0 1 1-5.5-5.5c.5 0 1 .1 1.5.2v3.2a2.5 2.5 0 1 0 1 2V3Z"></path>
+          <svg
+            class="social-icon tiktok-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              d="M14 3h3c.3 2.4 1.7 4 4 4.5v3a8 8 0 0 1-4-2.1v6.8a5.5 5.5 0 1 1-5.5-5.5c.5 0 1 .1 1.5.2v3.2a2.5 2.5 0 1 0 1 2V3Z"
+            ></path>
           </svg>
-          <svg class="social-icon whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L4 20l.8-3.8a8.5 8.5 0 1 1 15.7-4.4Z"></path>
-            <path d="M9 8.5c.2-.5.5-.5.8-.5h.4c.2 0 .4 0 .5.4l.7 1.7c.1.3.1.5-.1.7l-.5.6c-.2.2-.2.4 0 .6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.6.8c.3.1.4.3.4.5 0 .3-.2 1.2-.7 1.6-.5.4-1.2.6-2 .4-1-.2-2.2-.8-3.4-1.8-1-.9-1.8-2.1-2-3.2-.2-1 .1-1.9.4-2.4Z"></path>
+          <svg
+            class="social-icon whatsapp-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L4 20l.8-3.8a8.5 8.5 0 1 1 15.7-4.4Z"
+            ></path>
+            <path
+              d="M9 8.5c.2-.5.5-.5.8-.5h.4c.2 0 .4 0 .5.4l.7 1.7c.1.3.1.5-.1.7l-.5.6c-.2.2-.2.4 0 .6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.6.8c.3.1.4.3.4.5 0 .3-.2 1.2-.7 1.6-.5.4-1.2.6-2 .4-1-.2-2.2-.8-3.4-1.8-1-.9-1.8-2.1-2-3.2-.2-1 .1-1.9.4-2.4Z"
+            ></path>
           </svg>
         </div>
         <p class="maps-mark">Google Maps</p>
         <a class="btn footer-cta" href="contact.html">Get a free quote</a>
-        <p class="copy">© 2026 HML Towing &amp; Recovery | All Rights Reserved</p>
+        <p class="copy">
+          © 2026 HML Towing &amp; Recovery | All Rights Reserved
+        </p>
       </div>
     </footer>
 

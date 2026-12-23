@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-labelledby="title desc">
+  <title id="title">HML Towing and Recovery</title>
+  <desc id="desc">HML yellow and white towing and recovery logo</desc>
+  <rect width="360" height="120" fill="#000"/>
+  <text x="180" y="76" fill="#fff" font-family="Montserrat, Arial, sans-serif" font-size="82" font-weight="800" font-style="italic" text-anchor="middle" letter-spacing="-4">
+    <tspan fill="#fff">H</tspan><tspan fill="#ffc20e">M</tspan><tspan fill="#fff">L</tspan>
+  </text>
+  <text x="180" y="106" fill="#fff" font-family="Oswald, Montserrat, Arial, sans-serif" font-size="27" font-weight="600" text-anchor="middle" letter-spacing="3">TOWING &amp; RECOVERY</text>
+</svg>

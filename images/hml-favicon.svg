@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="10" fill="#000"/>
+  <circle cx="24" cy="24" r="21" fill="none" stroke="#ffc20e" stroke-width="3"/>
+  <text x="24" y="31" fill="#fff" font-family="Arial, sans-serif" font-size="19" font-weight="800" font-style="italic" text-anchor="middle" letter-spacing="-1.5">
+    <tspan>H</tspan><tspan fill="#ffc20e">M</tspan><tspan>L</tspan>
+  </text>
+</svg>

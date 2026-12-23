@@ -391,6 +391,13 @@ footer {
   text-transform: uppercase;
 }
 
+.home-logo img {
+  display: block;
+  width: 260px;
+  height: 87px;
+  object-fit: contain;
+}
+
 .gal {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -514,6 +521,7 @@ article p {
 .home-quote-hero .home-hero-content {
   width: min(100%, 760px);
   padding: 16px 0 8px;
+  text-align: center;
 }
 
 .home-quote-hero h1 {
@@ -521,8 +529,57 @@ article p {
   font: 600 clamp(32px, 6vw, 52px)/1.1 Oswald, sans-serif;
 }
 
+.home-quote-hero h1 span {
+  display: block;
+}
+
+.availability-247 {
+  display: inline-block;
+  color: var(--w);
+  text-shadow: 0 0 8px #ffc20e, 0 0 18px #ffc20e80;
+  animation: availability-pulse 1.8s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes availability-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.12);
+    opacity: 0.72;
+  }
+}
+
 .home-quote-hero .home-hero-content p {
   margin: 12px 0 4px;
+  color: var(--w);
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.secure-copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--y);
+}
+
+.secure-icon {
+  width: 28px;
+  height: 28px;
+  padding: 4px;
+  border: 2px solid var(--y);
+  border-radius: 50%;
+  background: #000;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 5px #ffc20e80);
 }
 
 .home-quote-hero .quote {
@@ -638,6 +695,7 @@ article p {
   .list {
     grid-template-columns: 1fr;
   }
+
 }
 
 @media (max-width: 1000px) {
@@ -669,11 +727,16 @@ article p {
   }
 
   .home-page header .in {
-    min-height: 76px;
+    min-height: 92px;
   }
 
   .home-logo {
     font-size: 26px;
+  }
+
+  .home-logo img {
+    width: 210px;
+    height: 70px;
   }
 
   .home-quote-hero {
@@ -707,5 +770,9 @@ article p {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .availability-247 {
+    animation: none;
   }
 }
