@@ -352,7 +352,7 @@ footer {
 .footer-contact-actions {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  max-width: 720px;
+  max-width: 520px;
   margin: 12px auto 0;
   gap: 8px;
 }
@@ -365,8 +365,9 @@ footer {
   gap: 4px;
   text-align: center;
   overflow-wrap: anywhere;
-  padding: 11px 8px;
-  font-size: 13px;
+  padding: 8px 6px;
+  font-size: 12px;
+  line-height: 1.2;
 }
 
 .drop {
