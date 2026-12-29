@@ -1,4 +1,9 @@
 const PHONE = "+64211164782";
+const PHONE_DISPLAY = "021 116 4782";
+
+document.querySelectorAll(".call").forEach((link) => {
+  link.textContent = `Call ${PHONE_DISPLAY}`;
+});
 
 document.getElementById("menu").onclick = (event) => {
   const isOpen = document.querySelector("nav").classList.toggle("open");
