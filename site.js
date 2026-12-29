@@ -1,10 +1,4 @@
-const PHONE = ""; // Your number, e.g. "+64211234567" (changes every page).
-
-if (PHONE) {
-  document.querySelectorAll(".call").forEach((link) => {
-    link.href = `tel:${PHONE}`;
-  });
-}
+const PHONE = "+64211164782";
 
 document.getElementById("menu").onclick = (event) => {
   const isOpen = document.querySelector("nav").classList.toggle("open");
