@@ -350,7 +350,20 @@ footer {
 }
 
 .bar {
-  display: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 720px;
+  margin: 24px auto 0;
+  gap: 8px;
+  padding: 10px 12px;
+  background: #000;
+}
+
+.bar a {
+  text-align: center;
+  overflow-wrap: anywhere;
+  padding: 11px 8px;
+  font-size: 13px;
 }
 
 .drop {
@@ -670,20 +683,14 @@ article p {
   }
 
   .bar {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
     position: fixed;
     bottom: 0;
     left: 0;
     right: 0;
     z-index: 9;
-    background: #000;
-    gap: 8px;
+    max-width: none;
+    margin: 0;
     padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
-  }
-
-  .bar a {
-    text-align: center;
   }
 
   footer {
