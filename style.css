@@ -349,25 +349,34 @@ footer {
   padding-top: 16px;
 }
 
-.footer-contact-actions {
+.contact-bar {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 20;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  max-width: 520px;
-  margin: 12px auto 0;
-  gap: 8px;
+  gap: 12px;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+  border-top: 3px solid var(--y);
+  background: #000;
 }
 
-.footer-contact-actions a {
+.contact-bar a {
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 4px;
+  min-height: 56px;
   text-align: center;
   overflow-wrap: anywhere;
-  padding: 8px 6px;
-  font-size: 12px;
-  line-height: 1.2;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: clamp(16px, 2vw, 22px);
+}
+
+body {
+  padding-bottom: calc(86px + env(safe-area-inset-bottom, 0px));
 }
 
 .drop {
