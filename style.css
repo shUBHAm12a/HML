@@ -356,7 +356,7 @@ footer {
   left: 0;
   z-index: 20;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
   padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
   border-top: 3px solid var(--y);
@@ -365,9 +365,11 @@ footer {
 
 .contact-bar a {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  min-height: 56px;
+  gap: 4px;
+  min-height: 64px;
   text-align: center;
   overflow-wrap: anywhere;
   padding: 8px 12px;
@@ -376,7 +378,21 @@ footer {
 }
 
 body {
-  padding-bottom: calc(86px + env(safe-area-inset-bottom, 0px));
+  padding-bottom: calc(94px + env(safe-area-inset-bottom, 0px));
+}
+
+@media (max-width: 600px) {
+  .contact-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-bar a:last-child {
+    grid-column: 1 / -1;
+  }
+
+  body {
+    padding-bottom: calc(166px + env(safe-area-inset-bottom, 0px));
+  }
 }
 
 .drop {
